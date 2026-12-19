@@ -8,3 +8,4 @@ TechFest 2026 is a fictional technology festival website made for lab practice. 
 - Events
 - Register
 - Media
+-Live on GitHub Pages
